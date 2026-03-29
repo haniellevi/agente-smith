@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la /c/Users/yanws/Desktop/Agent-SmithV6-workspace/backend/*.py)",
+      "Bash(xargs basename:*)"
+    ]
+  }
+}
